@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.resume{
+    width:40vw;
+    min-height: 100vh;
+    background-color: rgb(76, 122, 130);
+   display: flex;
+   
+   flex-direction: column;
+   justify-content: space-evenly;
+   align-items: center;
+}
+.photo{
+    height:150px;
+    width:150px;
+    background-image: url("photo.png");
+    background-size: cover;
+    border-radius: 50%;
+    display: flex;
+    flex-wrap: wrap;
+}
+ h2{
+    color: rgb(45, 45, 102);
+    text-decoration: underline;
+    margin-bottom: 1rem;
+    display: flex;
+    
+}
+.my-contect{
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:15px;
+}
+
+.my-email,.my-phone,.my-location{
+      
+   display: flex;
+    max-width:100%;
+    gap:10px;
+    justify-content: center;
+    
+}
+.my-email p,.my-location p,.my-phone p{
+    overflow-wrap: break-word;
+    word-break: break-all;
+}
+.profile{
+    width:60vw;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin-left: 20px;
+    margin-right: 20px;
+  
+    
+    
+}
+.skills,.language{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    justify-content: center;
+    align-items: center;
+}
+.portfolia{
+    display: flex;
+    justify-content: space-between;
+}
+.my-profile{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height: 100vh;
+    width: 60vw;
+}
+.personal h1{
+    margin-left: 20px;
+}
+.work{
+      margin-left: 20px;
+}
+@media(max-width:768px){
+    .photo{
+        height: 100px;
+        width: 100px;
+    }
+    .profile{
+        font-size: 13px;
+    }
+}
